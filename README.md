@@ -73,8 +73,5 @@
 </table>
 <h2 align="center">🐍 Contribuições</h2> 
 <p align="center"> 
-  <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jmmjml/jmmjml/snake-output/snake-dark.svg" /> 
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jmmjml/jmmjml/snake-output/snake.svg" /> 
-    <img src="https://raw.githubusercontent.com/jmmjml/jmmjml/snake-output/snake.svg" alt="Snake animation" /> 
-  </picture> 
+  <img src="https://raw.githubusercontent.com/jmmjml/jmmjml/snake-output/snake.svg" alt="Snake animation" />
 </p>
